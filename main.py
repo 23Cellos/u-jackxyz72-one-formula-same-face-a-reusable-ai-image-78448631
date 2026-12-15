@@ -8,12 +8,12 @@ kept within the competition gate of 1 to 1000 characters.
 import os
 from pathlib import Path
 
-ENTRY = """SAME FACE — Mara Vale, 34
-FACE LOCK: long-oval face shape, soft jaw, wide cheekbones; hazel almond eyes, eye spacing 1 eye-width, heavy lids; low straight dark brow; straight nose; full lower-lip mouth; warm fair skin texture, pores/freckles; left-eye mole; deeper left smile crease; auburn jaw-bob, centre-part hairline.
-STYLE/LIGHT LOCK: 35mm photoreal film; ivory/olive/rust palette; matte skin/grain; key 45° left 4800K; cool rim 6500K right; low contrast.
-TEMPLATE: {FACE}|{STYLE/LIGHT}|{POSE=seated gaze lens}|{WARDROBE=rust turtleneck}|{CAMERA=chest-up 85mm eye-level}|{SCENE=sunlit studio}. NEG: lookalike/plastic skin/extra moles/beauty symmetry.
-EXAMPLES (slots only): 1 Market standing/oranges/rust coat; 2 Café mug/cream blouse/laughs; 3 Gallery glance-back/sketchbook/olive blazer.
-QA PASS iff: eyes/brow/mole/hairline = ref; 5-finger hands if shown; key-left/rim-right, palette/grain intact; no drift/palette-creep/texture-noise/age-change. FAIL=regen. New character: swap FACE only."""
+ENTRY = """SAME FACE: Mara Vale,34
+FACE LOCK:long-oval,soft jaw,wide cheeks,round chin;hazel almond eyes,1-eye spacing,heavy lids;low straight dark brow;straight nose;full lower-lip mouth, w=1/3 face;warm fair skin pores/freckles;L-eye mole;deep L crease;auburn jaw-bob,centre-part hairline.
+STYLE/LIGHT LOCK:35mm photoreal;ivory/olive/rust palette;matte skin,ISO400 grain;key 45°L 4800K big-soft,rim6500K R narrow;contrast 3:1;WB=4800K.
+TEMPLATE:{FACE}|{STYLE/LIGHT} verbatim-only;{POSE=seated gaze lens}|{WARDROBE=rust knit}|{CAMERA=chest-up 85mm f/2.8}|{SCENE=studio}. NEG:lookalike/plastic/extra-mole/beauty-sym.
+EX(lock same,slots only): 1 P standing gaze-lens W rust coat C medium85 S market/oranges;2 P seated laughing mug W ivory blouse C chest-up85 S café;3 P glance-back sketchbook W olive blazer C waist-up85 S gallery.
+QA PASS iff:eyes/brow/mole/hairline=ref-overlay;hands 5 fingers if-shown;key-L/rim-R,palette/grain=ref;no drift/creep/noise/age!=34. FAIL=regen. New face:swap FACE only."""
 
 
 def main() -> None:
